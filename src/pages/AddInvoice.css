@@ -1,0 +1,107 @@
+.add-invoice-page {
+  padding: 30px 40px;
+  width: 100%;
+  margin: 0;
+  max-width: 100%;
+}
+
+.invoice-form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.line-items-section {
+  margin: 30px 0;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-header h3 {
+  margin: 0;
+}
+
+.predefined-select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.line-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.line-items-table th,
+.line-items-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.line-items-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.line-items-table input[type="text"],
+.line-items-table input[type="number"] {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.totals-section {
+  margin: 30px 0;
+}
+
+.totals-box {
+  background-color: #f8f9fa;
+  padding: 20px;
+  border-radius: 4px;
+  max-width: 400px;
+  margin-left: auto;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.total-row.total-due {
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #333;
+  margin-top: 10px;
+  padding-top: 15px;
+}
+
+.inline-input {
+  width: 120px;
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 0.85rem;
+}
+
